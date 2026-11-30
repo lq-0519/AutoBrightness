@@ -108,7 +108,7 @@ final class EngineBridge {
 
     /** Return complete configuration only for explicit commands; no per-light preference serialization is needed. */
     private JSONObject result(Throwable error) {
-        return BridgeProtocol.object("protocol", BridgeProtocol.WIRE_VERSION, "version", "1.1.0",
+        return BridgeProtocol.object("protocol", BridgeProtocol.WIRE_VERSION, "version", "1.1.1",
                 "initialized", settings.initialized(), "config", settings.exportConfig(),
                 "state", StatusBus.latest.json(), "error", error == null ? null : error.toString());
     }

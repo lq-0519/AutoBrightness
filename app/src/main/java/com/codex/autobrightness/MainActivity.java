@@ -78,7 +78,7 @@ public final class MainActivity extends Activity implements StatusBus.Listener {
         LinearLayout header = horizontal(); header.setPadding(dp(24), dp(12), dp(24), dp(12));
         TextView name = label("随光亮度", 25, TEXT); name.setTypeface(null, Typeface.BOLD);
         header.addView(name, new LinearLayout.LayoutParams(0, dp(48), 1));
-        TextView version = label("1.1.0  ·  独立后台", 16, MUTED); header.addView(version);
+        TextView version = label("1.1.1  ·  独立后台", 16, MUTED); header.addView(version);
         Button home = button("返回桌面");
         home.setOnClickListener(view -> returnToDesktop());
         LinearLayout.LayoutParams homeParams = new LinearLayout.LayoutParams(-2, dp(52));
@@ -228,7 +228,7 @@ public final class MainActivity extends Activity implements StatusBus.Listener {
         Button stop = button("关闭自动控制并停止后台"); stop.setOnClickListener(view -> {
             settings.putBoolean("enabled", false); showPage(0);
         }); add(content, stop, 10);
-        add(content, label("版本 1.1.0 · 适配 F202_MCA / Android 9", 15, MUTED), 0);
+        add(content, label("版本 1.1.1 · 适配 F202_MCA / Android 9", 15, MUTED), 0);
     }
 
     /** Update existing values without rebuilding layout or dispatching vehicle reads from the UI. */

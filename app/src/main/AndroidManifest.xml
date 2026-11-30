@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.codex.autobrightness" android:versionCode="3" android:versionName="1.1.0">
+    package="com.codex.autobrightness" android:versionCode="4" android:versionName="1.1.1">
     <uses-sdk android:minSdkVersion="28" android:targetSdkVersion="28" />
     <uses-permission android:name="com.codex.autobrightness.engine.permission.CONTROL" />
     <application android:label="随光亮度" android:icon="@drawable/ic_sun"
